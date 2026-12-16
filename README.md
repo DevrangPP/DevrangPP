@@ -57,16 +57,16 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [Youtube_Video_Downloader](https://github.com/DevrangPP/youtube-video-downloader) | Short description of what it does | Python |
+| [Youtube_Video_Downloader](https://github.com/DevrangPP/Youtube-Video-Download) | Short description of what it does | Python |
 
 
 
 ## 🤝 Let's Connect
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="linkedin.com/in/devrang-p-p-b846ba424"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="[https://www.instagram.com/YOUR_INSTAGRAM/](https://www.instagram.com/devrang_prasad?cnvx=MXdnb3U0MDFuY3Vrdg==)"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:devrang08official@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
