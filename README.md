@@ -45,21 +45,21 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DevrangPP&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevrangPP&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DevrangPP&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 ## 📌 Featured Projects
 
 | Project | Description | Tech |
 |---|---|---|
-| [Project One](https://github.com/YOUR_USERNAME/project-one) | Short description of what it does | Python |
-| [Project Two](https://github.com/YOUR_USERNAME/project-two) | Short description of what it does | C |
-| [Project Three](https://github.com/YOUR_USERNAME/project-three) | Short description of what it does | HTML, MySQL |
+| [Project One](https://github.com/DevrangPP/project-one) | Short description of what it does | Python |
+| [Project Two](https://github.com/DevrangPP/project-two) | Short description of what it does | C |
+| [Project Three](https://github.com/DevrangPP/project-three) | Short description of what it does | HTML, MySQL |
 
 ## 🤝 Let's Connect
 
