@@ -57,7 +57,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [Youtube_Video_Downloader](https://github.com/DevrangPP/Youtube-Video-Download) | Short description of what it does | Python |
+| [Youtube_Video_Downloader](https://github.com/DevrangPP/Youtube-Video-Download) | It is a SImple Python Program to Dowload Youtube Videos | Python |
 
 
 
