@@ -57,9 +57,9 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [Project One](https://github.com/DevrangPP/project-one) | Short description of what it does | Python |
-| [Project Two](https://github.com/DevrangPP/project-two) | Short description of what it does | C |
-| [Project Three](https://github.com/DevrangPP/project-three) | Short description of what it does | HTML, MySQL |
+| [Project One](https://github.com/DevrangPP/youtube-video-downloader) | Short description of what it does | Python |
+
+
 
 ## 🤝 Let's Connect
 
