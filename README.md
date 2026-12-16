@@ -57,7 +57,7 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [Project One](https://github.com/DevrangPP/youtube-video-downloader) | Short description of what it does | Python |
+| [Youtube_Video_Downloader](https://github.com/DevrangPP/youtube-video-downloader) | Short description of what it does | Python |
 
 
 
